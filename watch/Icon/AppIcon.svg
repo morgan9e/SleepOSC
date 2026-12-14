@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg12"
+   sodipodi:docname="AppIcon.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview12"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.45109573"
+     inkscape:cx="282.64511"
+     inkscape:cy="448.90693"
+     inkscape:window-width="1408"
+     inkscape:window-height="822"
+     inkscape:window-x="0"
+     inkscape:window-y="31"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg12" />
+  <!-- SleepOSC app icon: crescent moon + heartbeat on a night sky.
+       Edit freely, then from watch/:  swift Icon/render_icon.swift
+       watchOS crops it to a circle; keep the mark inside ~70% of the width. -->
+  <defs
+     id="defs5">
+    <radialGradient
+       id="sky"
+       gradientUnits="userSpaceOnUse"
+       cx="512"
+       cy="512"
+       r="768"
+       fx="512"
+       fy="452">
+      <stop
+         offset="0"
+         stop-color="#3B2E8F"
+         id="stop1" />
+      <stop
+         offset="0.6"
+         stop-color="#1A1446"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#0E0B26"
+         id="stop3" />
+    </radialGradient>
+    <!-- crescent = full disc minus the "bite" disc -->
+    <mask
+       id="crescent"
+       maskUnits="userSpaceOnUse"
+       x="-512"
+       y="-512"
+       width="1024"
+       height="1024">
+      <circle
+         cx="0"
+         cy="0"
+         r="280"
+         fill="#fff"
+         id="circle3" />
+      <circle
+         cx="120"
+         cy="75"
+         r="250"
+         fill="#000"
+         id="circle4" />
+    </mask>
+    <filter
+       id="moonGlow"
+       x="-0.15"
+       y="-0.15"
+       width="1.3"
+       height="1.3">
+      <feGaussianBlur
+         stdDeviation="35"
+         id="feGaussianBlur4" />
+    </filter>
+    <filter
+       id="pulseGlow"
+       x="-0.16666667"
+       y="-0.24071826"
+       width="1.3333333"
+       height="1.4814367">
+      <feGaussianBlur
+         stdDeviation="20"
+         id="feGaussianBlur5" />
+    </filter>
+  </defs>
+  <rect
+     width="1024"
+     height="1024"
+     fill="url(#sky)"
+     id="rect5" />
+  <!-- The mark, in a y-up frame centred on the canvas (nudged 8 px left of exact centre after
+       balancing the heavy moon against the heartbeat). Move it with this translate. -->
+  <g
+     transform="matrix(1,0,0,-1,500,518)"
+     id="g12">
+    <g
+       filter="url(#moonGlow)"
+       opacity="0.45"
+       id="g9">
+      <!-- glow: a blurred copy of the crescent -->
+      <circle
+         cx="0"
+         cy="0"
+         r="280"
+         fill="#ffe6a6"
+         mask="url(#crescent)"
+         id="circle9" />
+    </g>
+    <circle
+       cx="0"
+       cy="0"
+       r="280"
+       fill="#ffe7ae"
+       mask="url(#crescent)"
+       id="circle10" />
+    <g
+       fill="none"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="g11">
+      <polyline
+         points="-60,-10 60,-10 100,60 150,-130 200,140 240,-10 330,-10"
+         stroke="#ff6f9c"
+         stroke-opacity="0.6"
+         stroke-width="34"
+         filter="url(#pulseGlow)"
+         id="polyline10" />
+      <polyline
+         points="-60,-10 60,-10 100,60 150,-130 200,140 240,-10 330,-10"
+         stroke="#ff7fa6"
+         stroke-width="34"
+         id="polyline11" />
+    </g>
+  </g>
+</svg>

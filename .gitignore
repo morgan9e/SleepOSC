@@ -1,0 +1,8 @@
+*.xcuserstate
+.DS_Store
+__pycache__/
+xcuserdata/
+.venv/
+build/
+dist/
+local.mk
